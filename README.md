@@ -1,0 +1,1 @@
+# Estrat-gias-de-amostragem
